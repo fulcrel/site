@@ -17,14 +17,26 @@
     <meta property="og:url" content="https://fulcrel.com/" />
     <meta property="og:image" content="https://fulcrel.com/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Cpath d='M9 22L16 10l7 12H9z' fill='none' stroke='%23818cf8' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cline x1='7' y1='22' x2='25' y2='22' stroke='%2334d399' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E"
     />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("fulcrel_theme");
+          const preferDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (saved === "dark" || (!saved && preferDark)) {
+            document.documentElement.classList.add("dark");
+          }
+        } catch {}
+      })();
+    </script>
     <title>Fulcrel — AI as the Fulcrum</title>
   </head>
-  <body class="bg-white text-slate-900 antialiased selection:bg-indigo-100 selection:text-indigo-900">
+  <body class="bg-white text-slate-900 antialiased selection:bg-indigo-100 selection:text-indigo-900 dark:bg-slate-950 dark:text-slate-100 dark:selection:bg-indigo-500/30 dark:selection:text-indigo-200">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
