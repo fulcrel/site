@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1 --port 5191",
-    "deploy:cf": "pnpm run build && npx wrangler pages deploy dist --project-name fulcrel"
+    "deploy:cf": "pnpm run build && npx wrangler deploy"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",
