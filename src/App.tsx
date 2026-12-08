@@ -173,7 +173,7 @@ export function App() {
           <div>
             <strong className="text-slate-800 dark:text-slate-200">Fulcrel</strong> ·{" "}
             {lang === "en"
-              ? "AI as the fulcrum — freeing human energy to create greater value."
+              ? "With AI as the fulcrum, unlock greater value."
               : "以 AI 为支点，撬动更大的价值。"}
           </div>
           <div className="flex flex-wrap items-center gap-4">

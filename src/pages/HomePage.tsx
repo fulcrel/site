@@ -20,7 +20,7 @@ export function HomePage({
             </div>
             <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl sm:leading-[1.12]">
               {lang === "en"
-                ? "AI as the fulcrum — freeing human energy to create greater value."
+                ? "With AI as the fulcrum, unlock greater value."
                 : "以 AI 为支点，撬动更大的价值。"}
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-slate-600 dark:text-slate-300">
