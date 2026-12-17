@@ -39,8 +39,8 @@ export function BresoPage({ lang }: { lang: Lang }) {
             </h1>
             <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
               {lang === "en"
-                ? "Run Claude Code, Codex, Gemini CLI, Antigravity (agy), OpenCode, Aider, custom CLIs, and native shells side by side — with Mission Control, zero-server Remote SSH, mobile QR remote control, hot-switchable proxies, and strictly zero telemetry."
-                : "并排运行 Claude Code、Codex、Gemini CLI、Antigravity (agy)、OpenCode、Aider 与原生 Shell —— 内置 Mission Control 全局视图、零服务端 Remote SSH、手机扫码远程操控、会话级热切代理与严格零遥测。"}
+                ? "Run Claude Code, Codex, Gemini CLI, Antigravity (agy), OpenCode, Aider, custom CLIs, and native shells side by side — with Mission Control, zero-server Remote SSH, zero-port IM Bot mobile control, hot-switchable proxies, and strictly zero telemetry."
+                : "并排运行 Claude Code、Codex、Gemini CLI、Antigravity (agy)、OpenCode、Aider 与原生 Shell —— 内置 Mission Control 全局视图、零服务端 Remote SSH、零公网端口 IM 机器人手机远程操控、会话级热切代理与严格零遥测。"}
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -89,11 +89,11 @@ export function BresoPage({ lang }: { lang: Lang }) {
             },
             {
               icon: Smartphone,
-              title: lang === "en" ? "Zero-Server Mobile QR Control" : "零服务器手机扫码操控",
+              title: lang === "en" ? "Zero-Port IM Bot Mobile Control" : "零公网端口 IM 机器人远程操控",
               desc:
                 lang === "en"
-                  ? "Embedded pure-Rust HTTP + WebSocket PWA with live /api/health verification. Works out of the box over 4G/5G or via Tailscale, Cloudflare Named Tunnel, and custom fixed-port proxies (frp/ngrok)."
-                  : "内置纯 Rust WebSocket 移动端 PWA，扫码前实测公网连通性；支持默认零配置隧道，以及 Tailscale、Cloudflare 固定域名和固定端口（frp / ngrok / Caddy）。",
+                  ? "Control desktop & SSH agents natively from Telegram, Feishu / Lark, Discord, or Generic Webhook. 100% outbound with zero public ports, native lock-screen alerts, /new /diff /tail commands, and interactive approval cards."
+                  : "通过 Telegram、飞书 / Lark、Discord 或通用 Webhook 远程指挥桌面与 SSH Agent；纯桌面出站零公网端口，自带原生锁屏推送、飞书交互式卡片与 /new /diff /tail 全套指令。",
             },
             {
               icon: Server,

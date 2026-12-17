@@ -87,13 +87,13 @@ export function HomePage({
               </div>
               <p className="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                 {lang === "en"
-                  ? "Pure-Rust native GPU desktop workspace (GPUI + alacritty_terminal) for running Claude Code, Codex, Gemini CLI, and OpenCode in parallel — with Remote SSH, mobile QR remote control, hot-switch proxy router, and zero telemetry."
-                  : "纯 Rust 原生 GPU 桌面工作区（GPUI + alacritty_terminal），支持并排管理 Claude Code、Codex、Gemini CLI 与 OpenCode，内置 Remote SSH、手机扫码远程操控与热切代理路由。"}
+                  ? "Pure-Rust native GPU desktop workspace (GPUI + alacritty_terminal) for running Claude Code, Codex, Gemini CLI, and OpenCode in parallel — with Remote SSH, zero-port IM Bot mobile control, hot-switch proxy router, and zero telemetry."
+                  : "纯 Rust 原生 GPU 桌面工作区（GPUI + alacritty_terminal），支持并排管理 Claude Code、Codex、Gemini CLI 与 OpenCode，内置 Remote SSH、零公网端口 IM 机器人手机远程操控与热切代理路由。"}
               </p>
               <div className="mt-5 flex flex-wrap gap-2 text-[11px] font-medium text-slate-600 dark:text-slate-300">
                 {[
                   lang === "en" ? "Pure Rust + GPUI" : "纯 Rust + GPUI",
-                  lang === "en" ? "Mobile QR Control" : "手机扫码操控",
+                  lang === "en" ? "IM Bot Remote" : "IM 机器人远程",
                   lang === "en" ? "Remote SSH" : "零服务端 SSH",
                   lang === "en" ? "Zero Telemetry" : "严格零遥测",
                 ].map((tag) => (
