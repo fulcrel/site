@@ -1,21 +1,24 @@
 import { useEffect, useState } from "react";
 import { ExternalLink, Globe, Moon, Sun } from "lucide-react";
 import type { Lang } from "./data/vettia-demo";
+import { BresoPage } from "./pages/BresoPage";
 import { HomePage } from "./pages/HomePage";
 import { MindskillPage } from "./pages/MindskillPage";
 import { VettiaPage } from "./pages/VettiaPage";
 
 type Theme = "light" | "dark";
+type SiteRoute = "/" | "/breso" | "/vettia" | "/mindskill";
 
-function normalizeRoute(pathname: string): "/" | "/vettia" | "/mindskill" {
+function normalizeRoute(pathname: string): SiteRoute {
   const clean = pathname.replace(/\/+$/, "") || "/";
+  if (clean === "/breso") return "/breso";
   if (clean === "/vettia") return "/vettia";
   if (clean === "/mindskill") return "/mindskill";
   return "/";
 }
 
 export function App() {
-  const [route, setRoute] = useState<"/" | "/vettia" | "/mindskill">(() =>
+  const [route, setRoute] = useState<SiteRoute>(() =>
     normalizeRoute(window.location.pathname)
   );
   const [lang, setLang] = useState<Lang>(() => {
@@ -52,7 +55,12 @@ export function App() {
   useEffect(() => {
     localStorage.setItem("fulcrel_lang", lang);
     document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
-    if (route === "/vettia") {
+    if (route === "/breso") {
+      document.title =
+        lang === "zh"
+          ? "Breso — 面向多 CLI 编程 Agent 的纯 Rust 原生 GPU 工作区 | Fulcrel"
+          : "Breso — Pure-Rust GPU Workspace for CLI Coding Agents | Fulcrel";
+    } else if (route === "/vettia") {
       document.title =
         lang === "zh" ? "Vettia — 面向 AI 时代的开源技术一面平台 | Fulcrel" : "Vettia — AI-Era Technical Screening | Fulcrel";
     } else if (route === "/mindskill") {
@@ -96,6 +104,7 @@ export function App() {
             <nav className="flex items-center gap-1 text-xs font-semibold">
               {[
                 { path: "/", label: lang === "en" ? "Overview" : "首页" },
+                { path: "/breso", label: "Breso" },
                 { path: "/vettia", label: "Vettia" },
                 { path: "/mindskill", label: "Mindskill" },
               ].map((item) => (
@@ -164,6 +173,7 @@ export function App() {
 
       <main className="flex-1">
         {route === "/" && <HomePage lang={lang} onNavigate={navigate} />}
+        {route === "/breso" && <BresoPage lang={lang} />}
         {route === "/vettia" && <VettiaPage lang={lang} />}
         {route === "/mindskill" && <MindskillPage lang={lang} />}
       </main>
