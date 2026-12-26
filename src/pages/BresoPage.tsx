@@ -16,28 +16,28 @@ export function BresoPage({ lang }: { lang: Lang }) {
   return (
     <div className="space-y-16 pb-20">
       {/* Hero */}
-      <section className="border-b border-slate-200/80 bg-gradient-to-b from-slate-50 to-white dark:border-slate-800/80 dark:from-slate-900/70 dark:to-slate-950">
+      <section className="border-b border-zinc-200/80 bg-gradient-to-b from-zinc-50 to-white dark:border-zinc-800/80 dark:from-zinc-900/60 dark:to-zinc-950">
         <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6 sm:py-20">
           <div className="max-w-3xl">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-0.5 text-xs font-semibold text-emerald-700 dark:border-emerald-500/30 dark:bg-emerald-500/15 dark:text-emerald-300">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-3 py-0.5 text-xs font-semibold text-zinc-900 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100">
                 <Terminal className="h-3.5 w-3.5" />
                 Breso · MIT
               </span>
-              <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+              <span className="rounded-full bg-zinc-100 px-2.5 py-0.5 text-xs font-medium text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300">
                 {lang === "en" ? "Pure Rust · GPUI · Zero Electron" : "纯 Rust · GPUI · 零 Electron"}
               </span>
-              <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+              <span className="rounded-full bg-zinc-100 px-2.5 py-0.5 text-xs font-medium text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300">
                 {lang === "en" ? "macOS & Windows" : "macOS & Windows"}
               </span>
             </div>
 
-            <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl sm:leading-[1.12]">
+            <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-zinc-950 dark:text-zinc-50 sm:text-5xl sm:leading-[1.12]">
               {lang === "en"
                 ? "Native GPU desktop workspace for parallel CLI coding agents."
                 : "面向多 CLI 编程 Agent 的纯 Rust 原生 GPU 桌面工作区"}
             </h1>
-            <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
+            <p className="mt-4 text-base leading-relaxed text-zinc-600 dark:text-zinc-400 sm:text-lg">
               {lang === "en"
                 ? "Run Claude Code, Codex, Gemini CLI, Antigravity (agy), OpenCode, Aider, custom CLIs, and native shells side by side — with Mission Control, zero-server Remote SSH, zero-port IM Bot mobile control, hot-switchable proxies, and strictly zero telemetry."
                 : "并排运行 Claude Code、Codex、Gemini CLI、Antigravity (agy)、OpenCode、Aider 与原生 Shell —— 内置 Mission Control 全局视图、零服务端 Remote SSH、零公网端口 IM 机器人手机远程操控、会话级热切代理与严格零遥测。"}
@@ -48,7 +48,7 @@ export function BresoPage({ lang }: { lang: Lang }) {
                 href="https://github.com/fulcrel/breso/releases"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
+                className="inline-flex items-center gap-2 rounded-xl bg-zinc-950 px-5 py-3 text-sm font-semibold text-white transition hover:bg-zinc-800 dark:bg-zinc-50 dark:text-zinc-950 dark:hover:bg-zinc-200"
               >
                 <Download className="h-4 w-4" />
                 {lang === "en" ? "Download macOS / Windows" : "下载 macOS / Windows 安装包"}
@@ -57,7 +57,7 @@ export function BresoPage({ lang }: { lang: Lang }) {
                 href="https://github.com/fulcrel/breso"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+                className="inline-flex items-center gap-2 rounded-xl border border-zinc-200 bg-white px-5 py-3 text-sm font-semibold text-zinc-700 transition hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800"
               >
                 {lang === "en" ? "View on GitHub" : "访问 GitHub 仓库"}
                 <ExternalLink className="h-4 w-4" />
@@ -65,7 +65,7 @@ export function BresoPage({ lang }: { lang: Lang }) {
             </div>
           </div>
 
-          <div className="mt-10 overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-950 shadow-lg dark:border-slate-800">
+          <div className="mt-10 overflow-hidden rounded-2xl border border-zinc-200/80 bg-zinc-950 shadow-lg dark:border-zinc-800">
             <img
               src="/breso-screenshot.png"
               alt="Breso — Native GPU workspace for parallel CLI coding agents"
@@ -130,11 +130,11 @@ export function BresoPage({ lang }: { lang: Lang }) {
           ].map((c) => (
             <div
               key={c.title}
-              className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900/70"
+              className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-2xs dark:border-zinc-800 dark:bg-zinc-900/60"
             >
-              <c.icon className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
-              <h2 className="mt-3 text-sm font-bold text-slate-900 dark:text-white">{c.title}</h2>
-              <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-400">{c.desc}</p>
+              <c.icon className="h-5 w-5 text-zinc-900 dark:text-zinc-100" />
+              <h2 className="mt-3 text-sm font-bold text-zinc-950 dark:text-zinc-50">{c.title}</h2>
+              <p className="mt-2 text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">{c.desc}</p>
             </div>
           ))}
         </div>
@@ -142,15 +142,15 @@ export function BresoPage({ lang }: { lang: Lang }) {
 
       {/* Quick Start */}
       <section className="mx-auto max-w-5xl px-4 sm:px-6">
-        <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 dark:border-slate-800 dark:bg-slate-900/60 sm:p-8">
-          <div className="flex items-center gap-2 text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+        <div className="rounded-2xl border border-zinc-200 bg-zinc-50/70 p-6 dark:border-zinc-800 dark:bg-zinc-900/60 sm:p-8">
+          <div className="flex items-center gap-2 text-xs font-semibold text-zinc-800 dark:text-zinc-200">
             <Shield className="h-4 w-4" />
             {lang === "en" ? "30-Second Quick Start (Rust 1.88+, Zero Node.js)" : "30 秒快速开始（Rust 1.88+，无需 Node.js）"}
           </div>
-          <pre className="mt-4 overflow-x-auto rounded-xl bg-slate-950 p-4 font-mono text-xs leading-relaxed text-slate-200">
+          <pre className="mt-4 overflow-x-auto rounded-xl bg-zinc-950 p-4 font-mono text-xs leading-relaxed text-zinc-200">
             <code>{`git clone https://github.com/fulcrel/breso.git\ncd breso\ncargo run --release`}</code>
           </pre>
-          <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">
+          <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
             {lang === "en"
               ? "Or grab prebuilt macOS (.dmg) and Windows (.zip) archives directly from GitHub Releases."
               : "也可直接前往 GitHub Releases 下载预编译的 macOS (.dmg) 或 Windows (.zip) 安装包。"}

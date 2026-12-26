@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Fulcrel official website and interactive Vettia / Mindskill product showcase (Cloudflare Pages).",
+  "description": "Fulcrel official website and product showcase for Breso, Vettia, and Mindskill.",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5190",
     "typecheck": "tsc --noEmit",
